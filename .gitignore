@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+dist/
+.planning-data/
+.DS_Store
